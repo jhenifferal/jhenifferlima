@@ -619,6 +619,7 @@ footer{text-align:center;padding:2rem;font-size:.72rem;letter-spacing:.14em;text
 </head>
 <body>
 <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<span class="mk-spk mk-fix" aria-hidden="true" style="top:16%;left:3%;width:18px;height:18px;animation-delay:0s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span><span class="mk-spk mk-fix" aria-hidden="true" style="top:38%;right:4%;width:22px;height:22px;color:#2e7d5b;animation-delay:1.2s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span><span class="mk-spk mk-fix" aria-hidden="true" style="top:64%;left:5%;width:14px;height:14px;color:#2e7d5b;animation-delay:2.1s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span><span class="mk-spk mk-fix" aria-hidden="true" style="top:84%;right:7%;width:16px;height:16px;color:#f7a3ca;animation-delay:.7s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span>
 
 <header class="menubar">
   <div class="menu-inner">
@@ -648,6 +649,7 @@ footer{text-align:center;padding:2rem;font-size:.72rem;letter-spacing:.14em;text
       </video>
       <span class="hv-veil"></span>
     </div>
+    <span class="mk-spk" aria-hidden="true" style="top:12%;left:56%;width:24px;height:24px;animation-delay:.2s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span><span class="mk-spk" aria-hidden="true" style="top:42%;left:47%;width:14px;height:14px;color:#2e7d5b;animation-delay:1.4s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span><span class="mk-spk" aria-hidden="true" style="top:74%;left:62%;width:18px;height:18px;animation-delay:2.3s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span><span class="mk-spk" aria-hidden="true" style="top:22%;left:88%;width:16px;height:16px;color:#f7a3ca;animation-delay:.9s"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span>
     <div class="hero-cover">
       <div class="hero-copy reveal">
         <span class="hero-eyebrow">📌 Mídia Kit 2026</span>
@@ -660,8 +662,12 @@ footer{text-align:center;padding:2rem;font-size:.72rem;letter-spacing:.14em;text
         <p class="hero-motto">Beleza, autocuidado e lifestyle testados na rotina real, do jeitinho que se conta pra uma amiga</p>
         <div class="hero-ctas"><a href="#contato" class="ios-btn">Vamos conversar</a><a href="#portfolio" class="ios-btn ghost">Ver portfólio</a></div>
       </div>
+      <a href="#sobre" class="mk-cue" aria-label="Ir para Sobre"><span class="mk-mouse"><i></i></span></a>
     </div>
   </section>
+
+  <!-- faixa de destaques: os números vêm da capa automaticamente -->
+  <div class="mk-ticker" aria-hidden="true"><div class="mk-track" id="mkTrack"></div></div>
 
   <!-- SOBRE -->
   <section class="scene" id="sobre">
@@ -1255,7 +1261,7 @@ footer{text-align:center;padding:2rem;font-size:.72rem;letter-spacing:.14em;text
 <script>
 (function(){
   var DICT={
-    en:{"Vamos conversar":"Let's talk",
+    en:{"Vamos conversar":"Let's talk","Resposta em até 48h":"Reply within 48h","Mulheres de 25 a 44 anos":"Women aged 25 to 44",
       "Valores e pacotes sob consulta, enviados junto com uma proposta pensada pra sua campanha 🌟":"Rates and packages on request, sent together with a proposal designed for your campaign 🌟",
       "Cerca de 5,4 mil curtidas, 469 compartilhamentos, 182 comentários e 104 salvamentos":"About 5.4k likes, 469 shares, 182 comments and 104 saves",
       "Onde me encontrar":"Where to find me",
@@ -1531,7 +1537,7 @@ footer{text-align:center;padding:2rem;font-size:.72rem;letter-spacing:.14em;text
       "23,7%":"23.7%","8,6%":"8.6%","8,1%":"8.1%","5,5%":"5.5%","36,4%":"36.4%",
       "9,5%":"9.5%","4,0%":"4.0%","2,5%":"2.5%"
     },
-    es:{"Vamos conversar":"Hablemos",
+    es:{"Vamos conversar":"Hablemos","Resposta em até 48h":"Respuesta en hasta 48h","Mulheres de 25 a 44 anos":"Mujeres de 25 a 44 años",
       "Valores e pacotes sob consulta, enviados junto com uma proposta pensada pra sua campanha 🌟":"Valores y paquetes a consultar, enviados junto con una propuesta pensada para tu campaña 🌟",
       "Cerca de 5,4 mil curtidas, 469 compartilhamentos, 182 comentários e 104 salvamentos":"Cerca de 5,4 mil me gusta, 469 compartidos, 182 comentarios y 104 guardados",
       "Onde me encontrar":"Dónde encontrarme",
@@ -1831,7 +1837,7 @@ footer{text-align:center;padding:2rem;font-size:.72rem;letter-spacing:.14em;text
       "Guava · Pincel Encaixe Perfeito":"Guava · Perfect Fit brush",
       "Pantene · Sérum Bambu":"Pantene · Bamboo serum",
       "Combo L'Oréal":"L'Oréal combo",
-      "Abrir menu":"Open menu","Fechar":"Close",
+      "Abrir menu":"Open menu","Ir para Sobre":"Go to About","Fechar":"Close",
       "Ver marcas anteriores":"Previous brands","Ver próximas marcas":"Next brands",
       "Enviar e-mail para Jheniffer":"Email Jheniffer"
     },
@@ -1854,7 +1860,7 @@ footer{text-align:center;padding:2rem;font-size:.72rem;letter-spacing:.14em;text
       "Guava · Pincel Encaixe Perfeito":"Guava · Pincel Encaje Perfecto",
       "Pantene · Sérum Bambu":"Pantene · Sérum Bambú",
       "Combo L'Oréal":"Combo L'Oréal",
-      "Abrir menu":"Abrir menú","Fechar":"Cerrar",
+      "Abrir menu":"Abrir menú","Ir para Sobre":"Ir a Sobre mí","Fechar":"Cerrar",
       "Ver marcas anteriores":"Marcas anteriores","Ver próximas marcas":"Próximas marcas",
       "Enviar e-mail para Jheniffer":"Enviar correo a Jheniffer"
     }
@@ -2499,5 +2505,224 @@ document.querySelectorAll('.side[data-folder]').forEach(function(b){
   });
 })();
 </script>
+<!-- ===== camada de movimento 2: mais vida pro mídia kit ===== -->
+<style id="motion-v3">
+html,body{overflow-x:clip;}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* seções entram com um leve desfoque */
+.reveal{filter:blur(8px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1),filter .8s ease;}
+.reveal.vis{filter:none;}
+
+/* nome: as letras fazem uma ondinha de tempos em tempos */
+.mk-ch{display:inline-block;animation:mkWave 7s ease-in-out infinite;animation-delay:calc(2.4s + var(--d,0)*55ms);}
+.mk-ch::before{content:attr(data-c);}
+.hero-name .l2 .mk-ch{animation-delay:calc(2.9s + var(--d,0)*55ms);}
+@keyframes mkWave{0%,7%,100%{translate:0 0}3.5%{translate:0 -.12em}}
+
+/* brilhinhos */
+.mk-spk{position:absolute;z-index:2;pointer-events:none;color:var(--pink);animation:mkTwinkle 3.4s ease-in-out infinite;}
+.mk-spk svg{display:block;width:100%;height:100%;}
+.mk-spk.mk-fix{position:fixed;z-index:1;opacity:.7;}
+@keyframes mkTwinkle{0%,100%{opacity:.15;transform:scale(.5) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+
+/* capa: brilho passando no 6,5%, no botão principal e no card de destaque das métricas */
+.hero-kpi,.ios-btn,.stat-grid.v2 .hero-stat{position:relative;overflow:hidden;}
+.hero-kpi::after,.ios-btn:not(.ghost)::after,.stat-grid.v2 .hero-stat::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:mkShine 5.5s ease-in-out infinite;}
+.ios-btn:not(.ghost)::after{animation-delay:1.6s;}
+.stat-grid.v2 .hero-stat::after{animation-delay:.8s;}
+@keyframes mkShine{0%,60%{left:-60%}85%,100%{left:140%}}
+.ios-btn:not(.ghost){animation:mkGlow 2.8s ease-in-out infinite;}
+@keyframes mkGlow{0%,100%{box-shadow:0 10px 24px -10px rgba(242,92,162,.85),0 0 0 0 rgba(242,92,162,.38)}50%{box-shadow:0 10px 24px -10px rgba(242,92,162,.85),0 0 0 10px rgba(242,92,162,0)}}
+
+/* indicador de rolagem */
+.mk-cue{position:absolute;left:50%;bottom:.4rem;z-index:2;translate:-50% 0;width:44px;height:60px;display:flex;align-items:center;justify-content:center;animation:heroUp .8s 1.4s both;}
+.mk-mouse{width:26px;height:42px;border-radius:999px;border:2px solid rgba(43,43,43,.4);display:flex;justify-content:center;padding-top:7px;transition:border-color .2s;}
+.mk-mouse i{display:block;width:4px;height:8px;border-radius:2px;background:var(--pink);animation:mkCue 1.8s ease-in-out infinite;}
+.mk-cue:hover .mk-mouse{border-color:var(--pink);}
+.mk-cue:focus-visible{outline:2px solid var(--pink);outline-offset:2px;border-radius:12px;}
+@keyframes mkCue{0%{opacity:0;transform:translateY(-3px)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+@media(max-width:640px){.mk-cue{display:none;}}
+
+/* faixa de destaques, levemente inclinada */
+.mk-ticker{position:relative;z-index:3;margin:-.6rem calc(50% - 50vw - 40px) 3rem;rotate:-1.6deg;overflow:hidden;
+  background:linear-gradient(90deg,#c8327a,#a63d78 50%,#2e7d5b);color:#fff;padding:.85rem 0;box-shadow:0 18px 40px -22px rgba(200,50,122,.7);}
+.mk-track{display:flex;width:max-content;animation:mkMarquee 60s linear infinite;}
+.mk-ticker:hover .mk-track{animation-play-state:paused;}
+.mk-it{display:inline-flex;align-items:center;gap:.45rem;padding:0 0 0 1.2rem;white-space:nowrap;font-size:.92rem;font-weight:600;}
+.mk-it b{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;}
+.mk-it svg{width:14px;height:14px;margin-left:.75rem;opacity:.85;}
+@keyframes mkMarquee{to{transform:translateX(-50%)}}
+@media(max-width:640px){.mk-ticker{margin-bottom:2.2rem;padding:.7rem 0;}.mk-it{font-size:.84rem;}.mk-it b{font-size:1.05rem;}}
+
+/* palavras em rosa dos títulos ganham marca-texto */
+.mk-hl{background:linear-gradient(transparent 62%,rgba(242,92,162,.22) 62%) no-repeat 0 0/0% 100%;transition:background-size 1s cubic-bezier(.2,.7,.2,1) .5s;border-radius:2px;}
+.reveal.vis .mk-hl{background-size:100% 100%;}
+
+/* portfólio: vídeos entram em cascata e mostram o play no hover */
+.vcard{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease;}
+@media(hover:hover){.finder-main .vcard:hover{transform:scale(1.035);z-index:2;box-shadow:0 18px 36px -14px rgba(0,0,0,.55);}}
+.vcard::after{content:"";position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:50%;z-index:3;pointer-events:none;
+  background:rgba(242,92,162,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M8.5 5.5v13l10.5-6.5z'/%3E%3C/svg%3E") center/20px no-repeat;
+  box-shadow:0 6px 16px rgba(0,0,0,.35);opacity:0;transform:scale(.6);transition:opacity .25s ease,transform .35s cubic-bezier(.3,1.6,.5,1);}
+.vcard:hover::after,.vcard:focus-visible::after{opacity:1;transform:scale(1);}
+.vcard.mk-pop{animation:mkCardIn .55s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--mi,0)*45ms);}
+@keyframes mkCardIn{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
+
+/* "sua marca aqui": chama atenção das marcas */
+.logo-badge.open{animation:mkBob 3.2s ease-in-out infinite,mkRing 2.4s ease-out infinite;}
+.vcta{animation:mkRing 2.4s ease-out infinite;}
+@keyframes mkBob{0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes mkRing{0%{box-shadow:var(--shadow-sm),0 0 0 0 rgba(242,92,162,.45)}100%{box-shadow:var(--shadow-sm),0 0 0 12px rgba(242,92,162,0)}}
+.logo-item:hover .logo-badge{transform:translateY(-6px) rotate(-4deg);}
+
+/* nichos: emojis flutuando; no hover a tela treme como no modo de edição do iPhone */
+.app .emoji{display:inline-block;animation:mkFloat 3.6s ease-in-out infinite;animation-delay:calc(var(--i,0)*-.7s);}
+@keyframes mkFloat{0%,100%{translate:0 0}50%{translate:0 -4px}}
+@media(hover:hover){
+  .homescr:hover .app .icon{animation:mkJiggle .26s ease-in-out infinite alternate;}
+  .homescr:hover .app:nth-child(even) .icon{animation-direction:alternate-reverse;}
+}
+@keyframes mkJiggle{from{rotate:-2.5deg}to{rotate:2.5deg}}
+
+/* checklist: o primeiro item pulsa pra mostrar que dá pra marcar */
+.ios-check.mo-in li:first-child .tick{animation:mkTick 1.4s ease-out 1s 3;}
+@keyframes mkTick{0%{box-shadow:0 0 0 0 rgba(242,92,162,.5)}100%{box-shadow:0 0 0 10px rgba(242,92,162,0)}}
+.rem-list.green .ios-check.mo-in li:first-child .tick{animation-name:mkTickG;}
+@keyframes mkTickG{0%{box-shadow:0 0 0 0 rgba(46,125,91,.5)}100%{box-shadow:0 0 0 10px rgba(46,125,91,0)}}
+
+/* rastro de brilhos do cursor (só no computador) */
+.mk-trail{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:998;}
+
+@media(prefers-color-scheme:dark){
+  .mk-mouse{border-color:rgba(255,255,255,.45);}
+  .mk-hl{background-image:linear-gradient(transparent 62%,rgba(242,92,162,.32) 62%);}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal{filter:none;}
+  .mk-ch,.mk-spk,.mk-track,.mk-cue,.mk-mouse i,.hero-kpi::after,.ios-btn::after,.ios-btn:not(.ghost),.stat-grid.v2 .hero-stat::after,
+  .logo-badge.open,.vcta,.app .emoji,.homescr .app .icon,.vcard.mk-pop,.ios-check .tick{animation:none!important;}
+  .mk-hl{transition:none;background-size:100% 100%;}
+  .mk-trail{display:none;}
+}
+</style>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg>';
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+
+  /* 1. faixa de destaques: os números são lidos da capa, então atualizam sozinhos todo mês */
+  var tk=document.getElementById('mkTrack');
+  if(tk){
+    var items=[];
+    function it(h){items.push('<span class="mk-it">'+h+STAR+'</span>');}
+    var kn=document.querySelector('.kpi-n'), kl=document.querySelector('.kpi-l');
+    if(kn&&kl) it('<b>'+esc(kn.textContent.trim())+'</b> <span>'+esc(kl.textContent.trim())+'</span>');
+    document.querySelectorAll('.kpi-sub > span').forEach(function(s){
+      var b=s.querySelector('b'); if(!b) return;
+      var rest=s.textContent.replace(b.textContent,'').trim();
+      it('<b>'+esc(b.textContent.trim())+'</b> <span>'+esc(rest)+'</span>');
+    });
+    it('<span>Mulheres de 25 a 44 anos</span>');
+    it('<span>Audiência 100% orgânica</span>');
+    it('<span>Guava Skincare</span> <span>embaixadora oficial</span>');
+    it('<span>Vizzela Team</span>');
+    it('<span>Resposta em até 48h</span>');
+    var one=items.join('');
+    tk.innerHTML=one+one+one+one;
+  }
+
+  /* 2. nome: cada letra separada (o texto real continua lá para leitores de tela e Google) */
+  ['.hero-name .l1','.hero-name .l2'].forEach(function(sel){
+    var el=document.querySelector(sel); if(!el) return;
+    var t=el.textContent, h='<span class="sr-only">'+esc(t)+'</span><span aria-hidden="true">';
+    for(var i=0;i<t.length;i++) h+='<span class="mk-ch" data-c="'+esc(t[i])+'" style="--d:'+i+'"></span>';
+    el.innerHTML=h+'</span>';
+  });
+
+  /* 3. marca-texto nas palavras em rosa dos títulos */
+  document.querySelectorAll('h2 span[style*="--pink"]').forEach(function(s){s.classList.add('mk-hl');});
+
+  if(reduce) return;
+
+  function onView(els,fn,opt){
+    if(!('IntersectionObserver' in window)) return;
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fn(e.target);io.unobserve(e.target);}});},opt||{threshold:.3});
+    els.forEach(function(el){io.observe(el);});
+  }
+
+  /* 4. portfólio: vídeos entram em cascata ao aparecer e ao trocar de pasta */
+  var grid=document.getElementById('vidgrid'), seen=false;
+  function pop(){
+    if(!grid) return; var i=0;
+    grid.querySelectorAll('.vcard:not([hidden])').forEach(function(c){
+      c.classList.remove('mk-pop'); void c.offsetWidth;
+      c.style.setProperty('--mi',Math.min(i++,16)); c.classList.add('mk-pop');
+    });
+  }
+  if(grid) onView([grid],function(){seen=true;pop();},{threshold:.12});
+  document.querySelectorAll('.side[data-folder]').forEach(function(b){
+    b.addEventListener('click',function(){ if(seen) setTimeout(pop,0); });
+  });
+
+  /* 5. mais números contando: capa, gráficos e vídeos em destaque */
+  function fmt(v,dec,ds,ts){var s=v.toFixed(dec),p=s.split('.'),i=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,ts||'');return dec?i+ds+p[1]:i;}
+  function count(el){
+    var txt=el.textContent, m=txt.match(/\d[\d.,]*/); if(!m) return;
+    var run=m[0], last=Math.max(run.lastIndexOf('.'),run.lastIndexOf(',')), ds='.', ts='', dec=0;
+    if(last>=0){var after=run.length-last-1, ch=run[last], other=ch==='.'?',':'.';
+      if(after===3&&run.indexOf(other)<0){ts=ch;}else{ds=ch;ts=run.indexOf(other)>=0?other:'';dec=after;}}
+    var num=parseFloat(run.split(ts||'\u0000').join('').replace(ds,'.')); if(isNaN(num)) return;
+    el.style.setProperty('--cuc',getComputedStyle(el).color);
+    el.classList.add('cu');
+    var t0=null,D=1300;
+    function step(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,4);
+      el.setAttribute('data-v',txt.replace(run,fmt(num*e,dec,ds,ts)));
+      if(k<1)requestAnimationFrame(step);else{el.classList.remove('cu');el.removeAttribute('data-v');}}
+    requestAnimationFrame(step);
+  }
+  setTimeout(function(){
+    onView([].slice.call(document.querySelectorAll('.kpi-sub b')),function(el){setTimeout(function(){count(el);},900);},{threshold:.3});
+    onView([].slice.call(document.querySelectorAll('.legend b, .bar-row .top b, .yt-num b')),count,{threshold:.6});
+  },80);
+
+  /* 6. rastro de brilhos atrás do cursor (só com mouse) */
+  if(!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  var cv=document.createElement('canvas'); cv.className='mk-trail'; cv.setAttribute('aria-hidden','true');
+  document.body.appendChild(cv);
+  var cx=cv.getContext('2d'), dpr=Math.min(2,window.devicePixelRatio||1), P=[], raf=0, lastT=0;
+  var COL=['#f25ca2','#f7a3ca','#2e7d5b','#8fc2ab'];
+  function size(){cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;cx.setTransform(dpr,0,0,dpr,0,0);}
+  size(); window.addEventListener('resize',size);
+  function star(x,y,r,rot){
+    cx.save(); cx.translate(x,y); cx.rotate(rot); cx.beginPath();
+    cx.moveTo(0,-r); cx.quadraticCurveTo(0,0,r,0); cx.quadraticCurveTo(0,0,0,r);
+    cx.quadraticCurveTo(0,0,-r,0); cx.quadraticCurveTo(0,0,0,-r); cx.fill(); cx.restore();
+  }
+  function draw(){
+    var now=performance.now();
+    cx.clearRect(0,0,innerWidth,innerHeight);
+    P=P.filter(function(p){
+      var a=1-(now-p.t)/850; if(a<=0) return false;
+      p.x+=p.vx; p.y+=p.vy; p.rot+=.04;
+      cx.globalAlpha=a*.9; cx.fillStyle=p.c; star(p.x,p.y,p.r*(.5+a*.7),p.rot);
+      return true;
+    });
+    cx.globalAlpha=1;
+    raf=P.length?requestAnimationFrame(draw):0;
+  }
+  window.addEventListener('pointermove',function(e){
+    if(e.pointerType!=='mouse') return;
+    var t=performance.now(); if(t-lastT<45) return; lastT=t;
+    if(P.length>30) P.shift();
+    P.push({x:e.clientX+(Math.random()-.5)*8,y:e.clientY+(Math.random()-.5)*8,vx:(Math.random()-.5)*.5,vy:Math.random()*.5+.25,
+      r:4+Math.random()*4,c:COL[(Math.random()*4)|0],t:t,rot:Math.random()*6});
+    if(!raf) raf=requestAnimationFrame(draw);
+  },{passive:true});
+})();
+</script>
+
 </body>
 </html>
